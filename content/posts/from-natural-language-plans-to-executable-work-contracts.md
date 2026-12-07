@@ -56,7 +56,7 @@ Validation must have two enforcement moments. At admission, check the revision, 
 
 ## A green candidate can still be the wrong change
 
-I made a [small public fixture](https://github.com/ranjib/ranjib.github.io/tree/master/examples/work-contracts) for this essay, with its source included in the accompanying pull request. The contract is hand-authored to resemble a compiler output; it is **not** evidence that a production compiler emitted it. A Node script validates in-memory candidate changes for the first work slice. It neither runs a model nor edits a real Git worktree.
+I made a [small public fixture](https://github.com/ranjib/ranjib.github.io/tree/main/examples/work-contracts) for this essay, with its source included in the accompanying pull request. The contract is hand-authored to resemble a compiler output; it is **not** evidence that a production compiler emitted it. A Node script validates in-memory candidate changes for the first work slice. It neither runs a model nor edits a real Git worktree.
 
 Running `node examples/work-contracts/verify.mjs` gives four deterministic outcomes:
 
