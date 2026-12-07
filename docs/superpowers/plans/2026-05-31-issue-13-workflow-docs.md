@@ -26,7 +26,7 @@ Confirm the README names `public/`, `resources/`, and `.hugo_build.lock` as gene
 
 - [ ] **Step 3: Verify branch and PR workflow**
 
-Confirm the README says to start from latest `origin/main`, use a `codex/<topic>` feature branch, open a PR, update tracking tickets, and delete the branch after merge.
+Confirm the README says to start from latest `origin/master`, use a `codex/<topic>` feature branch, open a PR, update tracking tickets, and delete the branch after merge.
 
 - [ ] **Step 4: Verify public wiki workflow**
 

@@ -8,7 +8,7 @@
 
 **Tech Stack:** Hugo 0.162.0 extended, plain CSS (no SASS), Google Fonts (Inter, Source Serif 4, JetBrains Mono).
 
-**Branch:** All work on `nuke_theme`. Do NOT commit to `main`.
+**Branch:** All work on `nuke_theme`. Do NOT commit to `master`.
 
 ---
 
@@ -634,7 +634,7 @@ Expected: branch pushed to remote.
 
 ```bash
 gh pr create \
-  --base main \
+  --base master \
   --title "feat: migrate to first-party Hugo theme driven by design system tokens" \
   --body "$(cat <<'EOF'
 ## Summary
