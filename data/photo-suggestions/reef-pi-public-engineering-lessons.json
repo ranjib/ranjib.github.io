@@ -1,0 +1,15 @@
+{
+  "generator_version": "photo-blog-publishing-v1",
+  "generated_at": "2026-12-07T05:23:32Z",
+  "source_repo": "llm-wiki-ranjib",
+  "post_slug": "reef-pi-public-engineering-lessons",
+  "photos": [
+    {
+      "public_photo_id": "photo-reef-pi-public-engineering-lessons-93467ed518b2",
+      "image_path": "images/posts/reef-pi-public-engineering-lessons/photo-reef-pi-public-engineering-lessons-93467ed518b2.jpg",
+      "alt": "A yellow fish swims past pink anemone tentacles and orange clownfish.",
+      "caption": "A reef aquarium, the kind of system reef-pi was built to monitor and control.",
+      "kg_source": "llm-wiki-ranjib:photo-reef-pi-public-engineering-lessons-93467ed518b2"
+    }
+  ]
+}

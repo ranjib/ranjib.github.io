@@ -14,6 +14,8 @@ tags:
 
 reef-pi started as an open source Raspberry Pi reef tank controller. The public record now shows something larger: a hobby controller that grew into a small ecosystem of software, documentation, community support, and compatible hardware.
 
+{{< img src="images/posts/reef-pi-public-engineering-lessons/photo-reef-pi-public-engineering-lessons-93467ed518b2.jpg" alt="A yellow fish swims past pink anemone tentacles and orange clownfish." caption="A reef aquarium, the kind of system reef-pi was built to monitor and control." >}}
+
 That arc is interesting to me because reef-pi is not only about aquarium automation. It is a compact example of how public engineering systems mature when they need to survive real users, real hardware, and long-lived maintenance.
 
 ## Modules make the domain legible
