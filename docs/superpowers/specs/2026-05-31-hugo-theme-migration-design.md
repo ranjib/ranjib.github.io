@@ -8,7 +8,7 @@
 
 ## Goal
 
-Complete the migration of ranjib.dev from the Anatole git-submodule theme to a first-party, root-level Hugo layout powered by the `design-system/` design tokens. Ship as a PR against `master`. Create a tracking issue for deferred §8 items.
+Complete the migration of ranjib.dev from the Anatole git-submodule theme to a first-party, root-level Hugo layout powered by the `design-system/` design tokens. Ship as a PR against `main`. Create a tracking issue for deferred §8 items.
 
 ## Scope (this PR)
 
@@ -111,5 +111,5 @@ Before the PR is opened:
 ## Delivery
 
 1. Commit all new files on `nuke_theme`
-2. Open PR against `master`
+2. Open PR against `main`
 3. Open GitHub issue titled "Design system: deferred §8 items" listing the out-of-scope items above

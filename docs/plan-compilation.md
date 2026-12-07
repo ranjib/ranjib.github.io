@@ -10,7 +10,7 @@ precede compilation, but they do not authorize implementation.
    evidence references, and explicit uncertainty.
 2. Write a `PlanEnvelope` of dependency-linked slices with bounded paths and
    repository validator names. Planner prose must not assign an execution tier.
-3. Compile against the exact `master` commit. Import
+3. Compile against the exact `main` commit. Import
    `.locallab/validators.json` from that pinned Git object.
 4. Commit the spec, plan, and graph artifacts and reference them from the
    human-readable plan front matter:

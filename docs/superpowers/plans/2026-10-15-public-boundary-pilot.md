@@ -12,7 +12,7 @@ public leak checks, while the exported build/lint/test routes do not yet own a
 deterministic source-and-rendered boundary check. This plan closes that gap
 without reading private sources or replacing human privacy review.
 
-Graph `graph-b7841828f0910d588e1fa808` was compiled against blog `master` at
+Graph `graph-b7841828f0910d588e1fa808` was compiled against blog `main` at
 `c9faa913bae2c4185af1802e766868f0294f5eb1` with repository-owned validator
 commands imported from that exact Git object.
 

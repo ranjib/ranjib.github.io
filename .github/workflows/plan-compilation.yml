@@ -11,7 +11,7 @@ on:
       - ".github/workflows/plan-compilation.yml"
       - ".github/workflows/pr-provenance.yml"
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - "docs/superpowers/**"
       - "scripts/plan_check_standalone.py"

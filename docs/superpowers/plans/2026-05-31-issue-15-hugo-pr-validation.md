@@ -24,7 +24,7 @@ Create `.github/workflows/build.yml` with these triggers:
 on:
   pull_request:
     branches:
-      - master
+      - main
   workflow_dispatch:
 ```
 

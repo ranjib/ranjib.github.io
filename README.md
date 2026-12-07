@@ -20,7 +20,7 @@ The maintained website source is intentionally small:
 - `layouts/`, `assets/`, and `static/` contain the first-party Hugo layout,
   CSS pipeline, approved images, and static assets.
 - `archetypes/` defines defaults for new content.
-- `.github/workflows/deploy.yml` builds and publishes the site from `master`.
+- `.github/workflows/deploy.yml` builds and publishes the site from `main`.
 
 There is no Hugo theme submodule. Do not reintroduce a `themes/` directory or
 add a `theme =` line to `config.toml`; root-level layouts and assets are the
@@ -44,7 +44,7 @@ Build the site locally with:
 hugo --gc --minify
 ```
 
-The existing GitHub Actions deploy workflow uses Hugo and publishes `./public` to GitHub Pages on pushes to `master`.
+The existing GitHub Actions deploy workflow uses Hugo and publishes `./public` to GitHub Pages on pushes to `main`.
 
 ## Public Knowledge Graph Context
 
@@ -73,12 +73,12 @@ Website PRs that use wiki-derived context should mention the public pack path an
 
 ## Branch And PR Workflow
 
-The repository default branch is currently `master`. Treat "latest main" for this repository as latest `origin/master` unless the default branch is renamed.
+The repository default branch is `main`. Treat the latest `origin/main` as the starting point for new work.
 
 For each scoped issue:
 
 1. Fetch the latest default branch.
-2. Create a feature branch from `origin/master`, usually `codex/<issue-or-topic>`.
+2. Create a feature branch from `origin/main`, usually `codex/<issue-or-topic>`.
 3. Keep the branch scoped to one issue or a tightly related issue group.
 4. Validate the site with Hugo when the change can affect rendered output.
 5. Open a pull request linked to the tracking issue.
